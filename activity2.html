@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Conditional Statements iin JS</title>
+    </head>
+    <body>
+        <p>Click the button to get a time based greeting</p>
+        <button onclick="myFunction()">Try it</button>
+        <p id="id1"></p>
+        <p id="id2"></p>
+        <script>
+            function myFunction() {
+                var greeting 
+                var time = new Date().getHours()
+                if (time<10) {
+                    greeting = "Good morning"
+                }
+                else if (time<20) {
+                    greeting = "Good day"
+                }
+                else {
+                    greeting = "Good evening"
+                }
+                document.getElementById("id1").innerHTML = "Current hour is: "+ time
+                document.getElementById("id2").innerHTML = greeting 
+            }
+        </script>
+    </body>
+</html>
